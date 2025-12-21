@@ -120,13 +120,9 @@ CREATE TABLE MESSAGE (
 
 );
 
+SELECT * FROM WORK_USER;
+INSERT INTO WORK_USER (firstname, lastname, username, email, password) VALUES ('firstname', 'lastname', 'username', 'email','password');
 
 
 
-
-
-
-
-
-
-
+SELECT * FROM WORK_USER where email = 'emilyFry@gmail.com'
